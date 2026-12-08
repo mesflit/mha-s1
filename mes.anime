@@ -1,0 +1,25 @@
+{
+  "id": "mha",
+  "title": "My Hero Academia",
+  "category": "Aksiyon",
+  "genres": ["Aksiyon", "Macera", "Komedi"],
+  "year": 2016,
+  "score": 7.6,
+  "description": "Dünya nüfusunun yüzde 80'inin 'Özgünlük' adı verilen süper güçlerle doğduğu bir dünyada, kahramanlar ve kötüler her yerde karşı karşıya gelmektedir. Hiçbir gücü olmadan doğan ortaokul öğrencisi Izuku Midoriya, en büyük hayali olan kahramanlığa ve prestijli U.A. Lisesi'ne girmeye imkânsız gözüyle bakarken, dünyanın en büyük kahramanı All Might ile karşılaşması kaderini tamamen değiştirir.",
+  "poster": "poster.jpg",
+  "episodes": [
+    {"path": "s1/ep1", "title": "1. Sezon 1. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1338187, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 544448, "resolution": "854x480"}]},
+    {"path": "s1/ep2", "title": "1. Sezon 2. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1312342, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 526455, "resolution": "854x480"}]},
+    {"path": "s1/ep3", "title": "1. Sezon 3. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1247448, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 489734, "resolution": "854x480"}]},
+    {"path": "s1/ep4", "title": "1. Sezon 4. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1349993, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 544447, "resolution": "854x480"}]},
+    {"path": "s1/ep5", "title": "1. Sezon 5. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1050051, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 449469, "resolution": "854x480"}]},
+    {"path": "s1/ep6", "title": "1. Sezon 6. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1263108, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 522256, "resolution": "854x480"}]},
+    {"path": "s1/ep7", "title": "1. Sezon 7. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1304992, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 557526, "resolution": "854x480"}]},
+    {"path": "s1/ep8", "title": "1. Sezon 8. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1250559, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 514163, "resolution": "854x480"}]},
+    {"path": "s1/ep9", "title": "1. Sezon 9. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1167959, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 481601, "resolution": "854x480"}]},
+    {"path": "s1/ep10", "title": "1. Sezon 10. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1394249, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 566742, "resolution": "854x480"}]},
+    {"path": "s1/ep11", "title": "1. Sezon 11. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1454089, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 634126, "resolution": "854x480"}]},
+    {"path": "s1/ep12", "title": "1. Sezon 12. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1405478, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 588149, "resolution": "854x480"}]},
+    {"path": "s1/ep13", "title": "1. Sezon 13. Bölüm", "subtitles": ["tr", "en"], "bandwidth": 1278323, "resolution": "1920x1080", "variants": [{"name": "480p", "path": "480p", "bandwidth": 512117, "resolution": "854x480"}]}
+  ]
+}
